@@ -52,11 +52,18 @@ Mythologie :
 Cyber & Synth :
 - 🌃 Netrunner
 - 🤖 Synthétique
+- 💽 Programmes
 
 Compagnons :
 - 🐱 Chat (Canelle, grigou, shadow...)
 - 🐶 Chien (Biscuit, duchesse...)
 - 🐦 Oiseau (Birdy, plumy...)
+
+Historiques :
+- ⚔️ Gaulois
+- 🧭 Pirates
+- 🏺 Romains
+- ⚓ Vikings
 
 <p
 Utilisation
