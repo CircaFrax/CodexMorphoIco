@@ -31,7 +31,7 @@ Génération en masse : 12, 100, 1000 noms d'un coup (TXT / MD / CSV)
 Genres : Féminine / Masculine / Neutre → vert clair #BBF7D0.
 Mode français/anglais complet.
 
-## 14 Univers :
+## 19 Univers :
 
 Essentiels :
 - 🧑 Humain Réaliste
