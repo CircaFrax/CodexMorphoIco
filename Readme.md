@@ -28,7 +28,7 @@ CodexGenNamae est un utilitaire léger, pensé pour donner un nom cohérent en u
 Fonctionnalités v2.2.2
 Identité unique : prénom + nom / lignée / clan cohérent
 Génération en masse : 12, 100, 1000 noms d'un coup (TXT / MD / CSV)
-Genres : Féminine / Masculine / Neutre → vert clair #BBF7D0
+Genres : Féminine / Masculine / Neutre → vert clair #BBF7D0.
 Mode français/englais complet.
 
 ## 14 Univers :
